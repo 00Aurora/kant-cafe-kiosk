@@ -27,7 +27,7 @@ while True:
     for menu in menus:
         if choice == menu["id"]:
             selected = menu
-            print(selected)
+            #print(selected)
     
     # TODO 4. 메뉴를 찾지 못했다면 "없는 메뉴입니다. 다시 선택해주세요."를 출력하고
     #         메뉴 번호 입력으로 돌아가세요. (힌트: continue)
@@ -45,8 +45,9 @@ while True:
 
     # TODO 6. 메뉴 이름, 가격, 수량을 딕셔너리로 만들어 cart에 추가하세요.
     #         (힌트: cart.append({"name": ..., "price": ..., "count": ...}))
-
-    break  # TODO 1~6을 모두 완성한 뒤 이 줄을 지우세요. (무한 루프 방지용)
+    cart.append(selected)
+    #print(cart)
+    #break  # TODO 1~6을 모두 완성한 뒤 이 줄을 지우세요. (무한 루프 방지용)
 
 # TODO 7. cart가 비어 있으면 "주문 내역이 없습니다."를 출력하세요.
 #         비어 있지 않으면 for문으로 영수증을 출력하면서 합계를 계산하세요.
