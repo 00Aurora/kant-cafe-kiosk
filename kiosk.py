@@ -59,5 +59,5 @@ else:
         print(f"메뉴: {i["name"]}, 수량: {i["count"]}, 가격: {i["price"]} ")
         sum = i["count"] * i["price"]
         total += sum
-    print(total)
+#    print(total)
 # TODO 8. 합계가 10,000원 이상이면 10% 할인한 뒤 결제 금액을 출력하세요.
