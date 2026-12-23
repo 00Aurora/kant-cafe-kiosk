@@ -15,7 +15,7 @@ print("=== 카페 키오스크 ===")
 # TODO 1. for문으로 menus를 돌면서 메뉴판을 출력하세요.
 for a in menus:
     print(a) 
-print("0. 결제하기")
+    print("0. 결제하기")
 
 while True:
     choice = int(input("메뉴 번호: "))
@@ -27,6 +27,7 @@ while True:
     for menu in menus:
         if choice == menu["id"]:
             selected = menu
+            #print(selected)
             
     
     # TODO 4. 메뉴를 찾지 못했다면 "없는 메뉴입니다. 다시 선택해주세요."를 출력하고
