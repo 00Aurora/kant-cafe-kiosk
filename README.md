@@ -9,7 +9,7 @@
    ```
    git clone https://github.com/<내 아이디>/kant-cafe-kiosk.git
    ```
-3. VS Code로 열어 `kiosk.py`의 TODO를 1번부터 채웁니다.
+3. VS Code로 열어 `kiosk.py`의 TODO를 1번부터 채웁니다. **문제마다 브랜치를 하나씩** 만듭니다. 문제 설명과 브랜치 사용법은 [문제.md](문제.md)에 있습니다.
 4. 터미널에서 실행해 확인합니다.
    ```
    python kiosk.py
@@ -61,13 +61,18 @@
 
 ## 제출 방법
 
+문제마다 `todo-문제번호` 브랜치를 만들어 올립니다. 아래는 1번 문제의 예시입니다.
+
 ```
+git switch -c todo-1
 git add kiosk.py
-git commit -m "키오스크 과제 완성"
-git push
+git commit -m "TODO 1 메뉴판 출력"
+git push -u origin todo-1
 ```
 
-push한 뒤 **자기 저장소 링크**를 제출합니다. Pull Request는 보내지 않아도 됩니다.
+다음 브랜치는 `main`이 아니라 **방금 푼 브랜치에서** 만듭니다. (`todo-1`에서 `git switch -c todo-2`)
+
+`todo-1`부터 `todo-8`까지 모두 push한 뒤 **자기 저장소 링크**를 제출합니다. Pull Request는 보내지 않아도 됩니다.
 
 ## 도전 과제 (선택)
 
