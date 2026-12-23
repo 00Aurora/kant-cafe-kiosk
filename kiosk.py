@@ -66,3 +66,4 @@ if total >= 10000:
     total = total * 0.9
     print("10000원 이상 결제하셔서 10% 할인해드립니다.")
 print("결제금액: ",total,"원")
+
