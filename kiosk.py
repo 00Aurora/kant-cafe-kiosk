@@ -9,6 +9,7 @@ menus = [
 ]
 
 cart = []  # 주문 내역을 담을 리스트
+total = 0
 
 print("=== 카페 키오스크 ===")
 
@@ -56,4 +57,10 @@ if len(cart) == 0:
 else:
     for i in cart:
         print(f"메뉴: {i["name"]}, 수량: {i["count"]}, 가격: {i["price"]} ")
+        sum = i["count"] * i["price"]
+        total += sum
+#    print(total)
 # TODO 8. 합계가 10,000원 이상이면 10% 할인한 뒤 결제 금액을 출력하세요.
+if total > 10000:
+    total = total * 0.9
+print("결제금액: ",total)
