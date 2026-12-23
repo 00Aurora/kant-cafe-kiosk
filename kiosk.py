@@ -32,7 +32,7 @@ while True:
     
     # TODO 4. 메뉴를 찾지 못했다면 "없는 메뉴입니다. 다시 선택해주세요."를 출력하고
     #         메뉴 번호 입력으로 돌아가세요. (힌트: continue)
-    if choice not in range(len(menus)):
+    if choice not in range(len(menus)+1):
         print("없는 메뉴입니다. 다시 선택해주세요.")
         continue
     # TODO 5. 수량을 입력받으세요.
@@ -63,4 +63,5 @@ else:
 # TODO 8. 합계가 10,000원 이상이면 10% 할인한 뒤 결제 금액을 출력하세요.
 if total > 10000:
     total = total * 0.9
+    print("10000원 이상 결제하셔서 10% 할인해드립니다.")
 print("결제금액: ",total)
